@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 
 class HeroWidget extends StatelessWidget {
-  const HeroWidget({
-    super.key,
-    this.aspectRatio = 16 / 9,
-  });
+  const HeroWidget({super.key, this.aspectRatio = 16 / 9});
 
   final double aspectRatio;
 
@@ -18,6 +15,8 @@ class HeroWidget extends StatelessWidget {
           aspectRatio: aspectRatio,
           child: Image.asset(
             'assets/images/bg.jpg',
+            color: Colors.teal,
+            colorBlendMode: BlendMode.lighten,
             fit: BoxFit.cover,
           ),
         ),

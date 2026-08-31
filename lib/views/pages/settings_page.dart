@@ -26,6 +26,18 @@ class _SettingsPageState extends State<SettingsPage> {
           padding: const EdgeInsets.all(20.0),
           child: Column(
             children: [
+              ElevatedButton(
+                onPressed: () {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      duration: Duration(seconds: 3),
+                      content: Text('Snackbar'),
+                      behavior: SnackBarBehavior.floating,
+                    ),
+                  );
+                },
+                child: Text('open Snackbar'),
+              ),
               DropdownButton(
                 value: menuItem,
                 items: [
@@ -103,14 +115,7 @@ class _SettingsPageState extends State<SettingsPage> {
                   color: Colors.white,
                 ),
               ), //InkWell
-              ElevatedButton(
-                onPressed: () {},
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.teal,
-                  foregroundColor: Colors.white,
-                ),
-                child: Text('Click me!'),
-              ),
+
               FilledButton(onPressed: () {}, child: Text('Click me!')),
               TextButton(onPressed: () {}, child: Text('Click me!')),
               OutlinedButton(onPressed: () {}, child: Text('Click me!')),
